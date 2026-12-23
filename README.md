@@ -1,5 +1,5 @@
 # 💫 About Me:
-Full-stack JavaScript developer focused on building reliable, scalable web applications with **React, Node.js, TypeScript, and modern backend technologies**. I enjoy turning ideas into practical products, solving technical problems, and continuously deepening my understanding of software architecture and best practices. I’m particularly interested in developing clean, maintainable applications and growing into a well-rounded full-stack engineer.<br>
+"He who commands the root holds the thunder; where lesser builders mend broken walls, the true Warlord rewrites the laws of the realm—for a single keystroke of a sovereign mind outlives a thousand armies of syntax, and in the empire of logic, the throne belongs not to the loudest voice, but to the hand that compiles the truth. -- Prince Ceejay NG".<br>
 
 
 ## 🌐 Socials:
